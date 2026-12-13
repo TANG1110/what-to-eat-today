@@ -18,7 +18,7 @@ COPY postcss.config.js ./
 
 # 复制源代码
 COPY src ./src
-RUN mkdir -p public
+COPY public ./public
 
 # 构建应用
 RUN npm run build
